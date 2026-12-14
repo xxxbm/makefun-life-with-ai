@@ -10,7 +10,7 @@ from pathlib import Path
 
 ASSISTANTS_MEMORY = "My AI remembers every word I said in March"
 HUMANS_GAP = "but not why I opened the fridge"
-VERDICT = "together we make one whole brain."
+VERDICT = "together we make one almost-whole brain."
 
 JOKE = f"{ASSISTANTS_MEMORY} {HUMANS_GAP} -- {VERDICT}"
 
